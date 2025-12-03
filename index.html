@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário de Cadastro</title>
+  <!-- Link da CDN do Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KyZXEJr+MQ2fRe4l4E+0tAV8JMzyZZZZZ0eZmHp0Etkp2F0+GzLg4t2AkHt5cu9a" crossorigin="anonymous">
+  <style>
+    body {
+      background: linear-gradient(to right, #00c6ff, #0072ff); /* Gradiente de fundo */
+      font-family: Arial, Helvetica, sans-serif;
+      height: 100vh; /* Preenche toda a tela */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .form-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 400px; /* Largura máxima da div */
+    }
+    .form-label {
+      font-weight: bold;
+      text-align: left;
+      margin-bottom: 15px;
+    }
+    .form-control {
+      padding-bottom: 8px; /* Aumenta o espaço abaixo dos campos */
+      border-radius: 8px; /* Deixa os campos arredondados */
+      border: 1px solid #ccc;
+      width: 100%;
+      max-width: 400px;
+      margin-bottom: 20px;
+      padding: 10px;
+    }
+    .btn-custom {
+      background-color: #00c6ff;
+      color: white;
+      border-radius: 25px; /* Botão redondo */
+      width: 100%; /* O botão vai ocupar toda a largura */
+      padding: 15px; /* Aumenta a altura do botão */
+      border: none; /* Remove a borda preta do botão */
+      cursor: pointer;
+    }
+    .btn-custom:hover {
+      background-color: #0072ff;
+    }
+    .mb-3 {
+      margin-bottom: 20px; /* Adiciona mais espaço entre os campos */
+    }
+    h2 {
+      text-align: center; /* Centraliza o título */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Formulário</h2>
+    <form action="" method="POST">
+      <!-- Campo Nome -->
+      <div class="mb-3">
+        <label for="nome" class="form-label">Nome</label>
+        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+      </div>
+
+      <!-- Campo E-mail -->
+      <div class="mb-3">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" class="form-control" id="email" placeholder="abc@mail.com" required>
+      </div>
+
+      <!-- Campo Celular -->
+      <div class="mb-3">
+        <label for="celular" class="form-label">Celular</label>
+        <input type="tel" class="form-control" id="celular" placeholder="(00) 00000-0000" required>
+      </div>
+
+      <!-- Botão de Envio -->
+      <button type="submit" class="btn btn-custom">Enviar</button>
+    </form>
+  </div>
+
+  <!-- Script do Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-pzjw8f+ua7Kw1TIq0tp8g9U9Emj8W5WzDqD6ftQsSiiwEJzW07I5F5K8hPf0X4Ck" crossorigin="anonymous"></script>
+</body>
+</html>
